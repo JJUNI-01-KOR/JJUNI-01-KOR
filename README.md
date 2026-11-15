@@ -1,7 +1,7 @@
 # 김찬중
 
 ROS2로 로봇을 제어합니다. 실물 로봇의 자율주행과 도킹을 만들었고, Unity 디지털 트윈으로 공정을 시뮬레이션합니다.
-스마트팩토리 로봇 제어 직무를 준비하고 있습니다.
+로봇 제어 직무를 준비하고 있습니다.
 
 <a href="https://icejoong.tistory.com"><img src="https://img.shields.io/badge/Blog-000000?style=for-the-badge&logo=tistory&logoColor=white" alt="블로그"></a> <a href="mailto:joong0731@naver.com"><img src="https://img.shields.io/badge/Email-1F6FEB?style=for-the-badge&logo=maildotru&logoColor=white" alt="메일 joong0731@naver.com"></a>
 
