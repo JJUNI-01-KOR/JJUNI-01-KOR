@@ -1,9 +1,9 @@
 # 김찬중
 
-ROS2로 로봇을 제어하고, Unity로 그 공정을 시뮬레이션합니다.
+ROS2로 로봇을 제어합니다. 실물 로봇의 자율주행과 도킹을 만들었고, Unity 디지털 트윈으로 공정을 시뮬레이션합니다.
 스마트팩토리 로봇 제어 직무를 준비하고 있습니다.
 
-[블로그](https://icejoong.tistory.com) · [joong0731@naver.com](mailto:joong0731@naver.com)
+<a href="https://icejoong.tistory.com"><img src="https://img.shields.io/badge/Blog-000000?style=for-the-badge&logo=tistory&logoColor=white" alt="블로그"></a> <a href="mailto:joong0731@naver.com"><img src="https://img.shields.io/badge/Email-1F6FEB?style=for-the-badge&logo=maildotru&logoColor=white" alt="메일 joong0731@naver.com"></a>
 
 ## 프로젝트
 
@@ -48,10 +48,25 @@ TurtleBot3 실물 · Nav2 · ArUco · 2인 · 2026.07 ~ 08
 
 ## 기술
 
-<img src="https://skillicons.dev/icons?i=py,cs,ros,unity,opencv,qt,raspberrypi,ubuntu" height="44" alt="Python, C#, ROS, Unity, OpenCV, Qt, Raspberry Pi, Ubuntu">
-
-**주로 쓰는 것** Python · C# · ROS2 Humble(rclpy) · Nav2 · slam_toolbox · Unity 6 · OpenCV(ArUco) · PyQt5
-
-<img src="https://skillicons.dev/icons?i=cpp,docker" height="32" alt="C++, Docker">
-
-**써 본 것** C++ · Docker · RTAB-Map · TensorRT
+<table>
+<tr><td width="110"><b>주로 쓰는 것</b></td><td>
+<img src="https://img.shields.io/badge/ROS2_Humble-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS2 Humble">
+<img src="https://img.shields.io/badge/Nav2-22314E?style=flat-square&logo=ros&logoColor=white" alt="Nav2">
+<img src="https://img.shields.io/badge/slam__toolbox-22314E?style=flat-square&logo=ros&logoColor=white" alt="slam  toolbox">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/OpenCV_(ArUco)-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV (ArUco)">
+<img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PyQt5">
+<img src="https://img.shields.io/badge/Unity_6-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity 6">
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#">
+</td></tr>
+<tr><td><b>써 본 것</b></td><td>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/RTAB--Map-22314E?style=flat-square&logo=ros&logoColor=white" alt="RTAB-Map">
+<img src="https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="TensorRT">
+</td></tr>
+<tr><td><b>환경</b></td><td>
+<img src="https://img.shields.io/badge/Ubuntu_22.04-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu 22.04">
+<img src="https://img.shields.io/badge/Raspberry_Pi_4-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi 4">
+<img src="https://img.shields.io/badge/TurtleBot3-000000?style=flat-square&logo=ros&logoColor=22C3E6" alt="TurtleBot3">
+</td></tr>
+</table>
