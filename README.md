@@ -20,7 +20,7 @@ ROS2로 실물 로봇을 제어합니다. 협동로봇 FR5로 주문형 큐브 �
 <br>
 <b>해결한 문제</b> 벨트 끝 보정값이 168 mm까지 튀던 것을 큐브 고르는 기준을 바꿔 13.5 mm로, 탑 2층이 5.6 mm 어긋나던 것을 기준값을 다시 재서 1 mm 안으로 줄였습니다.
 <br><br>
-<a href="https://github.com/JJUNI-01-KOR/choco_main_project_FR5#readme">자세히 보기</a>
+<a href="https://youtu.be/Tf7NJavpxVw">시연 영상 보기</a> · <a href="https://github.com/JJUNI-01-KOR/choco_main_project_FR5#readme">자세히 보기</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/JJUNI-01-KOR/Turtlebot3-Guide-Robot"><img src="assets/guide-robot.jpg" width="100%" alt="TurtleBot3 방문자 안내 로봇"></a>
